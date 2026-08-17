@@ -2,8 +2,15 @@
   "common": {
     "searchFlowsint": "Search Flowsint"
   },
+  "command": {
+    "placeholder": "Type a command or search...",
+    "noResults": "No results found.",
+    "quickActions": "Quick Actions",
+    "allInvestigations": "All Investigations"
+  },
   "navigation": {
     "dashboard": "Dashboard",
+    "investigations": "Investigations",
     "flows": "Flows",
     "customTypes": "Custom types",
     "vault": "Vault",
@@ -15,6 +22,21 @@
     "api": "API",
     "togglePanel": "Toggle panel",
     "toggleNotes": "Toggle notes"
+  },
+  "breadcrumb": {
+    "unnamedFlow": "(Unnamed flow)"
+  },
+  "statusBar": {
+    "console": "Console",
+    "consoleOpen": "(Open)",
+    "scans": "Scans"
+  },
+  "investigation": {
+    "select": "Select an investigation",
+    "search": "Search investigations...",
+    "createNew": "Create new investigation",
+    "overview": "Overview",
+    "back": "back to case"
   },
   "preferences": {
     "title": "Preferences",
@@ -31,6 +53,8 @@
     "keyboardShortcuts": "Keyboard shortcuts"
   },
   "sketch": {
+    "search": "Search sketches and analyses...",
+    "createNew": "Create new sketch",
     "importEntities": "Import entities",
     "delete": "Delete sketch",
     "deleteConfirmTitle": "Delete Sketch",

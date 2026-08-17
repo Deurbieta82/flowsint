@@ -13,11 +13,13 @@ import { investigationService } from '@/api/investigation-service'
 import { sketchService } from '@/api/sketch-service'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Home } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 import { flowService } from '@/api/flow-service'
 
 export function PathBreadcrumb() {
   const { investigationId, id, type, flowId } = useParams({ strict: false })
   const location = useLocation()
+  const { t } = useTranslation()
 
   const { data: investigation, isLoading: isInvestigationLoading } = useQuery({
     queryKey: ['investigation', investigationId],
@@ -56,7 +58,7 @@ export function PathBreadcrumb() {
               <BreadcrumbItem className="min-w-0">
                 <BreadcrumbLink asChild>
                   <Link to="/dashboard/flows" className="truncate block font-medium">
-                    Flows
+                    {t('navigation.flows')}
                   </Link>
                 </BreadcrumbLink>
               </BreadcrumbItem>
@@ -68,7 +70,7 @@ export function PathBreadcrumb() {
                       {isFlowLoading ? (
                         <Skeleton className="h-4 w-24" />
                       ) : (
-                        flow?.name || '(Unnamed flow)'
+                        flow?.name || t('breadcrumb.unnamedFlow')
                       )}
                     </BreadcrumbPage>
                   </BreadcrumbItem>

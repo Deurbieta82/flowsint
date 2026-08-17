@@ -2,8 +2,15 @@
   "common": {
     "searchFlowsint": "Cerca in Flowsint"
   },
+  "command": {
+    "placeholder": "Digita un comando o cerca...",
+    "noResults": "Nessun risultato.",
+    "quickActions": "Azioni rapide",
+    "allInvestigations": "Tutte le indagini"
+  },
   "navigation": {
     "dashboard": "Dashboard",
+    "investigations": "Indagini",
     "flows": "Flows",
     "customTypes": "Tipi personalizzati",
     "vault": "Vault",
@@ -15,6 +22,21 @@
     "api": "API",
     "togglePanel": "Mostra/nascondi pannello",
     "toggleNotes": "Mostra/nascondi note"
+  },
+  "breadcrumb": {
+    "unnamedFlow": "(Flow senza nome)"
+  },
+  "statusBar": {
+    "console": "Console",
+    "consoleOpen": "(Aperta)",
+    "scans": "Scansioni"
+  },
+  "investigation": {
+    "select": "Seleziona un'indagine",
+    "search": "Cerca indagini...",
+    "createNew": "Crea nuova indagine",
+    "overview": "Panoramica",
+    "back": "torna all'indagine"
   },
   "preferences": {
     "title": "Preferenze",
@@ -31,6 +53,8 @@
     "keyboardShortcuts": "Scorciatoie da tastiera"
   },
   "sketch": {
+    "search": "Cerca sketch e analisi...",
+    "createNew": "Crea nuovo sketch",
     "importEntities": "Importa entità",
     "delete": "Elimina sketch",
     "deleteConfirmTitle": "Elimina sketch",

@@ -134,7 +134,7 @@ export function Command() {
       </Button>
       <CommandDialog open={open} onOpenChange={setOpen}>
         <CommandInput
-          placeholder="Type a command or search..."
+          placeholder={t('command.placeholder')}
           value={searchQuery}
           onValueChange={setSearchQuery}
         />
@@ -144,11 +144,11 @@ export function Command() {
           ) : (
             <>
               {filteredData.investigations.length === 0 && filteredData.analyses.length === 0 ? (
-                <CommandEmpty>No results found.</CommandEmpty>
+                <CommandEmpty>{t('command.noResults')}</CommandEmpty>
               ) : (
                 <>
                   {filteredData.investigations.length > 0 && (
-                    <CommandGroup heading="Investigations">
+                    <CommandGroup heading={t('navigation.investigations')}>
                       {filteredData.investigations.map((investigation: Investigation) => (
                         <React.Fragment key={investigation.id}>
                           <CommandItem
@@ -217,7 +217,7 @@ export function Command() {
                   )}
 
                   <CommandSeparator />
-                  <CommandGroup heading="Quick Actions">
+                  <CommandGroup heading={t('command.quickActions')}>
                     <CommandItem
                       onSelect={() => {
                         navigate({ to: '/dashboard/investigations' })
@@ -226,7 +226,7 @@ export function Command() {
                     >
                       <div className="flex items-center gap-2">
                         <Fingerprint className="h-4 w-4" />
-                        <span>All Investigations</span>
+                        <span>{t('command.allInvestigations')}</span>
                       </div>
                     </CommandItem>
                     <CommandItem
@@ -237,7 +237,7 @@ export function Command() {
                     >
                       <div className="flex items-center gap-2">
                         <Workflow className="h-4 w-4" />
-                        <span>Enrichers</span>
+                        <span>{t('navigation.enrichers')}</span>
                       </div>
                     </CommandItem>
                   </CommandGroup>

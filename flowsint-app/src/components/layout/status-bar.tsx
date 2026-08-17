@@ -5,6 +5,7 @@ import { useLayoutStore } from '@/stores/layout-store'
 import { Link, useParams } from '@tanstack/react-router'
 import InfoDialog from './info'
 import { memo } from 'react'
+import { useTranslation } from 'react-i18next'
 import { isMac } from '@/lib/utils'
 import { useQuery } from '@tanstack/react-query'
 import { scanService } from '@/api/scan-service'
@@ -14,6 +15,7 @@ export const StatusBar = memo(() => {
   const { id: sketch_id } = useParams({ strict: false })
   const isOpenConsole = useLayoutStore((s) => s.isOpenConsole)
   const toggleConsole = useLayoutStore((s) => s.toggleConsole)
+  const { t } = useTranslation()
 
   const { data: scans, isLoading } = useQuery({
     queryKey: ['scans', 'list'],
@@ -43,7 +45,7 @@ export const StatusBar = memo(() => {
             >
               <Terminal strokeWidth={1.4} className="h-3 w-3" />
               <span>
-                Console {isOpenConsole ? '(Open)' : ''}{' '}
+                {t('statusBar.console')} {isOpenConsole ? t('statusBar.consoleOpen') : ''}{' '}
                 <span className="text-[.7rem] opacity-60">({isMac ? '⌘' : 'ctrl'}D)</span>
               </span>
             </Button>
@@ -60,7 +62,7 @@ export const StatusBar = memo(() => {
                   <ZapOff strokeWidth={1.4} className="h-3 w-3" />
                 )}
                 <span>
-                  Scans{' '}
+                  {t('statusBar.scans')}{' '}
                   <span className="text-xs opacity-80">
                     {isLoading ? '(-)' : `(${scans?.length ?? 0})`}
                   </span>
@@ -76,7 +78,7 @@ export const StatusBar = memo(() => {
         <Link to="/dashboard/vault">
           <Button variant="ghost" size="sm" className="h-6 gap-1 text-xs">
             <Unlock strokeWidth={1.4} className="h-3 w-3 opacity-60" />
-            <span>Vault</span>
+            <span>{t('navigation.vault')}</span>
           </Button>
         </Link>
         {/* <Button variant="ghost" size="sm" className="h-6 gap-1 text-xs">
