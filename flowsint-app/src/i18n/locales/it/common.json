@@ -1,0 +1,46 @@
+{
+  "common": {
+    "searchFlowsint": "Cerca in Flowsint"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "flows": "Flows",
+    "customTypes": "Tipi personalizzati",
+    "vault": "Vault",
+    "enrichers": "Enricher",
+    "profile": "Profilo",
+    "logout": "Esci",
+    "github": "GitHub",
+    "support": "Supporto",
+    "api": "API",
+    "togglePanel": "Mostra/nascondi pannello",
+    "toggleNotes": "Mostra/nascondi note"
+  },
+  "preferences": {
+    "title": "Preferenze",
+    "theme": "Tema",
+    "themeLight": "Chiaro",
+    "themeDark": "Scuro",
+    "themeSystem": "Sistema",
+    "toggleTheme": "Cambia tema",
+    "language": "Lingua"
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "general": "Generali",
+    "keyboardShortcuts": "Scorciatoie da tastiera"
+  },
+  "sketch": {
+    "importEntities": "Importa entità",
+    "delete": "Elimina sketch",
+    "deleteConfirmTitle": "Elimina sketch",
+    "deleteConfirmMessage": "Vuoi davvero eliminare questo sketch? L'operazione non può essere annullata.",
+    "deleteLoading": "Eliminazione dello sketch in corso...",
+    "deleteSuccess": "Sketch eliminato",
+    "deleteError": "Eliminazione dello sketch non riuscita"
+  },
+  "language": {
+    "english": "English",
+    "italian": "Italiano"
+  }
+}

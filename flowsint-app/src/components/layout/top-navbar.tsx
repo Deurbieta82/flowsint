@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from '@tanstack/react-router'
 import InvestigationSelector from './investigation-selector'
 import SketchSelector from './sketch-selector'
 import { memo, useCallback } from 'react'
+import { useTranslation } from 'react-i18next'
 import { useQuery } from '@tanstack/react-query'
 import { Switch } from '../ui/switch'
 import { Label } from '../ui/label'
@@ -38,6 +39,7 @@ export const TopNavbar = memo(() => {
   const { investigationId, id, type } = useParams({ strict: false })
   const toggleAnalysis = useLayoutStore((s) => s.toggleAnalysis)
   const isOpenAnalysis = useLayoutStore((s) => s.isOpenAnalysis)
+  const { t } = useTranslation()
 
   const { data: collaborators = [] } = useQuery<Collaborator[]>({
     queryKey: queryKeys.investigations.collaborators(investigationId!),
@@ -84,7 +86,7 @@ export const TopNavbar = memo(() => {
             <>
               <Switch checked={isOpenAnalysis} onCheckedChange={handleToggleAnalysis} id="notes" />
               <Label htmlFor="notes">
-                Toggle notes
+                {t('navigation.toggleNotes')}
                 <span className="text-[.7rem] -ml-1 opacity-60">({isMac ? '⌘' : 'ctrl'}L)</span>
               </Label>
             </>
@@ -105,6 +107,7 @@ export function InvestigationMenu({
   sketchId: string
 }) {
   const { canEdit } = usePermissions()
+  const { t } = useTranslation()
   const toggleSettingsModal = useGraphSettingsStore((s) => s.toggleSettingsModal)
   const toggleKeyboardShortcutsModal = useGraphSettingsStore((s) => s.toggleKeyboardShortcutsModal)
   const setImportModalOpen = useGraphSettingsStore((s) => s.setImportModalOpen)
@@ -145,15 +148,15 @@ export function InvestigationMenu({
     e.stopPropagation()
 
     const confirmed = await confirm({
-      title: 'Delete Sketch',
-      message: `Are you sure you want to delete this sketch ? This action cannot be undone.`
+      title: t('sketch.deleteConfirmTitle'),
+      message: t('sketch.deleteConfirmMessage')
     })
 
     if (confirmed) {
       toast.promise(deleteSketchMutation.mutateAsync(sketchId), {
-        loading: 'Deleting sketch...',
-        success: () => `Sketch has been deleted`,
-        error: 'Failed to delete sketch'
+        loading: t('sketch.deleteLoading'),
+        success: () => t('sketch.deleteSuccess'),
+        error: t('sketch.deleteError')
       })
     }
   }
@@ -168,14 +171,14 @@ export function InvestigationMenu({
         </div>
       </DropdownMenuTrigger>
       <DropdownMenuContent className="w-56" align="start">
-        <DropdownMenuLabel>Settings</DropdownMenuLabel>
+        <DropdownMenuLabel>{t('settings.title')}</DropdownMenuLabel>
         <DropdownMenuGroup>
           <DropdownMenuItem onClick={toggleSettingsModal}>
-            General
+            {t('settings.general')}
             <DropdownMenuShortcut>⌘G</DropdownMenuShortcut>
           </DropdownMenuItem>
           <DropdownMenuItem onClick={toggleKeyboardShortcutsModal}>
-            Keyboard shortcuts
+            {t('settings.keyboardShortcuts')}
             <DropdownMenuShortcut>⌘K</DropdownMenuShortcut>
           </DropdownMenuItem>
         </DropdownMenuGroup>
@@ -187,7 +190,7 @@ export function InvestigationMenu({
             rel="noopener noreferrer"
             href="https://github.com/reconurge/flowsint"
           >
-            GitHub
+            {t('navigation.github')}
           </a>
         </DropdownMenuItem>
         <DropdownMenuItem>
@@ -197,19 +200,19 @@ export function InvestigationMenu({
             rel="noopener noreferrer"
             href="https://github.com/reconurge/flowsint/issues"
           >
-            Support
+            {t('navigation.support')}
           </a>
         </DropdownMenuItem>
-        <DropdownMenuItem disabled>API</DropdownMenuItem>
+        <DropdownMenuItem disabled>{t('navigation.api')}</DropdownMenuItem>
         {canEdit && (
           <>
             <DropdownMenuSeparator />
             <DropdownMenuItem onClick={() => setImportModalOpen(true)}>
-              <Upload /> Import entities
+              <Upload /> {t('sketch.importEntities')}
             </DropdownMenuItem>
             <DropdownMenuSeparator />
             <DropdownMenuItem onClick={handleDelete} variant="destructive">
-              Delete sketch
+              {t('sketch.delete')}
             </DropdownMenuItem>
           </>
         )}

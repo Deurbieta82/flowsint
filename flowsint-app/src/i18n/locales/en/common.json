@@ -1,0 +1,46 @@
+{
+  "common": {
+    "searchFlowsint": "Search Flowsint"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "flows": "Flows",
+    "customTypes": "Custom types",
+    "vault": "Vault",
+    "enrichers": "Enrichers",
+    "profile": "Profile",
+    "logout": "Log out",
+    "github": "GitHub",
+    "support": "Support",
+    "api": "API",
+    "togglePanel": "Toggle panel",
+    "toggleNotes": "Toggle notes"
+  },
+  "preferences": {
+    "title": "Preferences",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "toggleTheme": "Toggle theme",
+    "language": "Language"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "keyboardShortcuts": "Keyboard shortcuts"
+  },
+  "sketch": {
+    "importEntities": "Import entities",
+    "delete": "Delete sketch",
+    "deleteConfirmTitle": "Delete Sketch",
+    "deleteConfirmMessage": "Are you sure you want to delete this sketch ? This action cannot be undone.",
+    "deleteLoading": "Deleting sketch...",
+    "deleteSuccess": "Sketch has been deleted",
+    "deleteError": "Failed to delete sketch"
+  },
+  "language": {
+    "english": "English",
+    "italian": "Italiano"
+  }
+}
