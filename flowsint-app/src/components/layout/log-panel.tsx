@@ -2,6 +2,7 @@ import { logService } from '@/api/log-service'
 import { useConfirm } from '../use-confirm-dialog'
 import { useParams } from '@tanstack/react-router'
 import { memo } from 'react'
+import { useTranslation } from 'react-i18next'
 import { useEvents } from '@/hooks/use-events'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { queryKeys } from '@/api/query-keys'
@@ -10,6 +11,7 @@ import { TerminalLogViewer } from '../terminal'
 export const LogPanel = memo(() => {
   const { id: sketch_id } = useParams({ strict: false })
   const { confirm } = useConfirm()
+  const { t } = useTranslation()
   const { logs, refetch } = useEvents(sketch_id as string)
   const queryClient = useQueryClient()
 
@@ -34,8 +36,8 @@ export const LogPanel = memo(() => {
     if (!sketch_id) return
     if (
       !(await confirm({
-        title: 'Delete all logs',
-        message: 'Are you sure you want to delete all logs?'
+        title: t('logs.deleteAllTitle'),
+        message: t('logs.deleteAllMessage')
       }))
     )
       return

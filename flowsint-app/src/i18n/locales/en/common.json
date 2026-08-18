@@ -2,6 +2,27 @@
   "common": {
     "searchFlowsint": "Search Flowsint"
   },
+  "about": {
+    "title": "About Flowsint",
+    "intro": "<strong>Flowsint</strong> is an <strong>investigation and intelligence platform</strong> built to support complex research workflows involving <strong>people, organizations, infrastructure, and online activity</strong>.",
+    "intro2": "Whether you're conducting <strong>cyber investigations</strong>, mapping out <strong>fraud networks</strong>, or gathering intelligence for <strong>threat assessments</strong>, Flowsint helps you collect, visualize, and understand fragmented data points in a structured and interactive way.",
+    "whatItDoesTitle": "What Flowsint Does",
+    "whatItDoes1": "<strong>Connects scattered data</strong> — emails, domains, social accounts, IPs, phone numbers, addresses, and more — into a single <strong>investigative graph</strong>.",
+    "whatItDoes2": "Offers <strong>visual enrichers</strong> to pivot from one entity to related ones: find <strong>connected individuals</strong>, discover <strong>infrastructure</strong>, uncover <strong>aliases</strong>.",
+    "whatItDoes3": "<strong>Tracks and saves investigation states</strong> over time, letting you explore multiple hypotheses or revisit older threads without losing context.",
+    "whatItDoes4": "Supports <strong>live data enrichment</strong> from custom or built-in enrichers, giving you <strong>actionable insights</strong> as you explore.",
+    "whyUseTitle": "Why Use Flowsint?",
+    "whyUse1": "Built for <strong>speed and clarity</strong> — fast graph rendering, clean UI, responsive enrichers.",
+    "whyUse2": "<strong>Flexible graph model</strong> that mirrors how investigators think — not just tables and tags, but <strong>relationships</strong>.",
+    "whyUse3": "Ideal for <strong>solo analysts and teams</strong> that need to move fast, explore freely, and make sense of <strong>partial or messy data</strong>.",
+    "useCasesTitle": "Use Cases",
+    "useCases1": "Mapping <strong>digital infrastructure</strong> of individuals or organizations",
+    "useCases2": "Investigating <strong>online fraud schemes</strong> or <strong>fake identities</strong>",
+    "useCases3": "Uncovering <strong>links between actors</strong> across platforms",
+    "useCases4": "Visualizing the reach of <strong>leaked or exposed data</strong>",
+    "useCases5": "Tracking <strong>threat actor behavior</strong> across social and technical surfaces",
+    "closing": "Flowsint is designed for <strong>professionals</strong> who need <strong>full control</strong> over their investigation logic, from how data is structured to how relationships are interpreted. It's not just a tool — it's a <strong>flexible workspace</strong> for building intelligence."
+  },
   "command": {
     "placeholder": "Type a command or search...",
     "noResults": "No results found.",
@@ -37,6 +58,10 @@
     "createNew": "Create new investigation",
     "overview": "Overview",
     "back": "back to case"
+  },
+  "logs": {
+    "deleteAllTitle": "Delete all logs",
+    "deleteAllMessage": "Are you sure you want to delete all logs?"
   },
   "preferences": {
     "title": "Preferences",

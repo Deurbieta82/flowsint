@@ -2,6 +2,27 @@
   "common": {
     "searchFlowsint": "Cerca in Flowsint"
   },
+  "about": {
+    "title": "Informazioni su Flowsint",
+    "intro": "<strong>Flowsint</strong> è una <strong>piattaforma di indagine e intelligence</strong> progettata per supportare flussi di ricerca complessi che coinvolgono <strong>persone, organizzazioni, infrastrutture e attività online</strong>.",
+    "intro2": "Che tu stia conducendo <strong>indagini cyber</strong>, mappando <strong>reti di frode</strong> o raccogliendo intelligence per <strong>valutazioni delle minacce</strong>, Flowsint ti aiuta a raccogliere, visualizzare e comprendere dati frammentati in modo strutturato e interattivo.",
+    "whatItDoesTitle": "Cosa fa Flowsint",
+    "whatItDoes1": "<strong>Collega dati dispersi</strong> — email, domini, account social, IP, numeri di telefono, indirizzi e altro — in un unico <strong>grafo investigativo</strong>.",
+    "whatItDoes2": "Offre <strong>enricher visuali</strong> per passare da un'entità a quelle collegate: trovare <strong>persone connesse</strong>, scoprire <strong>infrastrutture</strong>, individuare <strong>alias</strong>.",
+    "whatItDoes3": "<strong>Traccia e salva lo stato delle indagini</strong> nel tempo, permettendoti di esplorare più ipotesi o di riprendere piste precedenti senza perdere il contesto.",
+    "whatItDoes4": "Supporta l'<strong>arricchimento dei dati in tempo reale</strong> tramite enricher personalizzati o integrati, offrendoti <strong>informazioni utilizzabili</strong> mentre esplori.",
+    "whyUseTitle": "Perché usare Flowsint?",
+    "whyUse1": "Costruito per <strong>velocità e chiarezza</strong> — rendering rapido del grafo, interfaccia pulita, enricher reattivi.",
+    "whyUse2": "<strong>Modello a grafo flessibile</strong> che rispecchia il modo di ragionare degli investigatori — non solo tabelle ed etichette, ma <strong>relazioni</strong>.",
+    "whyUse3": "Ideale per <strong>analisti singoli e team</strong> che devono muoversi rapidamente, esplorare liberamente e dare senso a <strong>dati parziali o disordinati</strong>.",
+    "useCasesTitle": "Casi d'uso",
+    "useCases1": "Mappare l'<strong>infrastruttura digitale</strong> di persone o organizzazioni",
+    "useCases2": "Indagare su <strong>schemi di frode online</strong> o <strong>identità false</strong>",
+    "useCases3": "Scoprire <strong>collegamenti tra attori</strong> su più piattaforme",
+    "useCases4": "Visualizzare la diffusione di <strong>dati trapelati o esposti</strong>",
+    "useCases5": "Tracciare il <strong>comportamento degli attori delle minacce</strong> su superfici social e tecniche",
+    "closing": "Flowsint è pensato per <strong>professionisti</strong> che necessitano del <strong>pieno controllo</strong> sulla logica della propria indagine, da come i dati sono strutturati a come le relazioni vengono interpretate. Non è solo uno strumento: è uno <strong>spazio di lavoro flessibile</strong> per costruire intelligence."
+  },
   "command": {
     "placeholder": "Digita un comando o cerca...",
     "noResults": "Nessun risultato.",
@@ -37,6 +58,10 @@
     "createNew": "Crea nuova indagine",
     "overview": "Panoramica",
     "back": "torna all'indagine"
+  },
+  "logs": {
+    "deleteAllTitle": "Elimina tutti i log",
+    "deleteAllMessage": "Vuoi davvero eliminare tutti i log?"
   },
   "preferences": {
     "title": "Preferenze",
