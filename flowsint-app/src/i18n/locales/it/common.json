@@ -29,6 +29,10 @@
     "quickActions": "Azioni rapide",
     "allInvestigations": "Tutte le indagini"
   },
+  "confirm": {
+    "cancel": "Annulla",
+    "continue": "Continua"
+  },
   "navigation": {
     "dashboard": "Dashboard",
     "investigations": "Indagini",

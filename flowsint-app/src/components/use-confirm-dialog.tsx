@@ -9,6 +9,7 @@ import {
 } from '@/components/ui/dialog'
 
 import { Button } from '@/components/ui/button'
+import { useTranslation } from 'react-i18next'
 import React, {
   createContext,
   type ReactNode,
@@ -113,6 +114,8 @@ const ConfirmDialog = ({
   title: string
   message: string
 }) => {
+  const { t } = useTranslation()
+
   return (
     <Dialog open={open} onOpenChange={onCancel}>
       <DialogContent>
@@ -122,11 +125,11 @@ const ConfirmDialog = ({
           <DialogClose asChild>
             <div>
               <Button onClick={onCancel} variant="secondary">
-                Cancel
+                {t('confirm.cancel')}
               </Button>
             </div>
           </DialogClose>
-          <Button onClick={onConfirm}>Continue</Button>
+          <Button onClick={onConfirm}>{t('confirm.continue')}</Button>
         </div>
       </DialogContent>
     </Dialog>
