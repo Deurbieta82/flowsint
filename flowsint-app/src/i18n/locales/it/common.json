@@ -1,6 +1,8 @@
 {
   "common": {
-    "searchFlowsint": "Cerca in Flowsint"
+    "searchFlowsint": "Cerca in Flowsint",
+    "search": "Cerca...",
+    "noSearchResultsHint": "Prova a modificare i termini di ricerca per trovare quello che cerchi."
   },
   "about": {
     "title": "Informazioni su Flowsint",
@@ -33,6 +35,23 @@
     "cancel": "Annulla",
     "continue": "Continua"
   },
+  "analysis": {
+    "searchPlaceholder": "Cerca analisi...",
+    "createNew": "Crea nuova analisi",
+    "noMatching": "Nessuna analisi corrispondente",
+    "noneYet": "Nessuna analisi",
+    "emptyDescription": "Questa indagine non contiene alcuna analisi. Le analisi ti permettono di organizzare e documentare le tue scoperte.",
+    "createFirst": "Crea la tua prima analisi",
+    "createSuccess": "Analisi creata con successo",
+    "createError": "Creazione dell'analisi non riuscita: {{message}}"
+  },
+  "errors": {
+    "loadInvestigations": "Impossibile caricare le indagini",
+    "loadSketches": "Impossibile caricare gli sketch",
+    "loadAnalyses": "Impossibile caricare le analisi",
+    "fetchDescription": "Si è verificato un errore durante il recupero dei dati. Riprova.",
+    "unknown": "Errore sconosciuto"
+  },
   "navigation": {
     "dashboard": "Dashboard",
     "investigations": "Indagini",
@@ -46,7 +65,10 @@
     "support": "Supporto",
     "api": "API",
     "togglePanel": "Mostra/nascondi pannello",
-    "toggleNotes": "Mostra/nascondi note"
+    "toggleNotes": "Mostra/nascondi note",
+    "items": "Elementi",
+    "entities": "Entità",
+    "add": "Aggiungi"
   },
   "breadcrumb": {
     "unnamedFlow": "(Flow senza nome)"
@@ -61,7 +83,8 @@
     "search": "Cerca indagini...",
     "createNew": "Crea nuova indagine",
     "overview": "Panoramica",
-    "back": "torna all'indagine"
+    "back": "torna all'indagine",
+    "listHeading": "Indagini"
   },
   "logs": {
     "deleteAllTitle": "Elimina tutti i log",
@@ -90,7 +113,11 @@
     "deleteConfirmMessage": "Vuoi davvero eliminare questo sketch? L'operazione non può essere annullata.",
     "deleteLoading": "Eliminazione dello sketch in corso...",
     "deleteSuccess": "Sketch eliminato",
-    "deleteError": "Eliminazione dello sketch non riuscita"
+    "deleteError": "Eliminazione dello sketch non riuscita",
+    "noMatching": "Nessuno sketch corrispondente",
+    "noneYet": "Nessuno sketch",
+    "emptyDescription": "Questa indagine non contiene alcuno sketch. Gli sketch ti permettono di organizzare e visualizzare i tuoi dati come grafi.",
+    "createFirst": "Crea il tuo primo sketch"
   },
   "language": {
     "english": "English",

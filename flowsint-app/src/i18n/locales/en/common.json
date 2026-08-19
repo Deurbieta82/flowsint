@@ -1,6 +1,8 @@
 {
   "common": {
-    "searchFlowsint": "Search Flowsint"
+    "searchFlowsint": "Search Flowsint",
+    "search": "Search...",
+    "noSearchResultsHint": "Try adjusting your search query to find what you're looking for."
   },
   "about": {
     "title": "About Flowsint",
@@ -33,6 +35,23 @@
     "cancel": "Cancel",
     "continue": "Continue"
   },
+  "analysis": {
+    "searchPlaceholder": "Search analyses...",
+    "createNew": "Create New analysis",
+    "noMatching": "No matching analyses",
+    "noneYet": "No analyses yet",
+    "emptyDescription": "This investigation doesn't contain any analysis. Analyses let you organize and document your findings.",
+    "createFirst": "Create your first analysis",
+    "createSuccess": "Analysis created successfully",
+    "createError": "Failed to create analysis: {{message}}"
+  },
+  "errors": {
+    "loadInvestigations": "Couldn't load investigations",
+    "loadSketches": "Couldn't load sketches",
+    "loadAnalyses": "Couldn't load analyses",
+    "fetchDescription": "Something went wrong while fetching data. Please try again.",
+    "unknown": "Unknown error"
+  },
   "navigation": {
     "dashboard": "Dashboard",
     "investigations": "Investigations",
@@ -46,7 +65,10 @@
     "support": "Support",
     "api": "API",
     "togglePanel": "Toggle panel",
-    "toggleNotes": "Toggle notes"
+    "toggleNotes": "Toggle notes",
+    "items": "Items",
+    "entities": "Entities",
+    "add": "Add"
   },
   "breadcrumb": {
     "unnamedFlow": "(Unnamed flow)"
@@ -61,7 +83,8 @@
     "search": "Search investigations...",
     "createNew": "Create new investigation",
     "overview": "Overview",
-    "back": "back to case"
+    "back": "back to case",
+    "listHeading": "Cases"
   },
   "logs": {
     "deleteAllTitle": "Delete all logs",
@@ -90,7 +113,11 @@
     "deleteConfirmMessage": "Are you sure you want to delete this sketch ? This action cannot be undone.",
     "deleteLoading": "Deleting sketch...",
     "deleteSuccess": "Sketch has been deleted",
-    "deleteError": "Failed to delete sketch"
+    "deleteError": "Failed to delete sketch",
+    "noMatching": "No matching sketches",
+    "noneYet": "No sketches yet",
+    "emptyDescription": "This investigation doesn't contain any sketch. Sketches let you organize and visualize your data as graphs.",
+    "createFirst": "Create your first sketch"
   },
   "language": {
     "english": "English",

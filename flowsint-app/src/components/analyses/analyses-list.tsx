@@ -14,6 +14,7 @@ import { formatDistanceToNow } from 'date-fns'
 import { queryKeys } from '@/api/query-keys'
 import ErrorState from '../shared/error-state'
 import { usePermissions } from '@/hooks/use-can'
+import { useTranslation } from 'react-i18next'
 
 const AnalysisItem = ({ analysis, active }: { analysis: Analysis; active: boolean }) => {
   return (
@@ -47,6 +48,7 @@ const AnalysisItem = ({ analysis, active }: { analysis: Analysis; active: boolea
 }
 
 const AnalysisList = () => {
+  const { t } = useTranslation()
   const { canEdit } = usePermissions()
   const { investigationId, id, type } = useParams({ strict: false })
   const queryClient = useQueryClient()
@@ -88,7 +90,7 @@ const AnalysisList = () => {
       queryClient.invalidateQueries({
         queryKey: queryKeys.analyses.byInvestigation(investigationId || '')
       })
-      toast.success('Analysis created successfully')
+      toast.success(t('analysis.createSuccess'))
       investigationId &&
         navigate({
           to: '/dashboard/investigations/$investigationId/$type/$id',
@@ -97,7 +99,9 @@ const AnalysisList = () => {
     },
     onError: (error) => {
       toast.error(
-        'Failed to create analysis: ' + (error instanceof Error ? error.message : 'Unknown error')
+        t('analysis.createError', {
+          message: error instanceof Error ? error.message : t('errors.unknown')
+        })
       )
     }
   })
@@ -105,8 +109,8 @@ const AnalysisList = () => {
   if (error)
     return (
       <ErrorState
-        title="Couldn't load analyses"
-        description="Something went wrong while fetching data. Please try again."
+        title={t('errors.loadAnalyses')}
+        description={t('errors.fetchDescription')}
         error={error}
         onRetry={() => refetch()}
       />
@@ -121,7 +125,7 @@ const AnalysisList = () => {
             className="h-7 w-7"
             onClick={() => createMutation.mutate()}
             disabled={createMutation.isPending}
-            title="Create New analysis"
+            title={t('analysis.createNew')}
           >
             <PlusIcon className="h-4 w-4" />
           </Button>
@@ -129,7 +133,7 @@ const AnalysisList = () => {
         <Input
           type="search"
           className="!border border-border h-7"
-          placeholder="Search analyses..."
+          placeholder={t('analysis.searchPlaceholder')}
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
         />
@@ -155,12 +159,12 @@ const AnalysisList = () => {
             <FileText className="h-10 w-10 text-yellow-500" />
             <div className="space-y-1">
               <h3 className="text-sm font-semibold text-foreground">
-                {searchQuery ? 'No matching analyses' : 'No analyses yet'}
+                {searchQuery ? t('analysis.noMatching') : t('analysis.noneYet')}
               </h3>
               <p className="text-xs opacity-70 max-w-xs">
                 {searchQuery
-                  ? "Try adjusting your search query to find what you're looking for."
-                  : "This investigation doesn't contain any analysis. Analyses let you organize and document your findings."}
+                  ? t('common.noSearchResultsHint')
+                  : t('analysis.emptyDescription')}
               </p>
             </div>
             <Button
@@ -170,7 +174,7 @@ const AnalysisList = () => {
               disabled={createMutation.isPending}
             >
               <PlusIcon className="w-4 h-4 mr-2" />
-              Create your first analysis
+              {t('analysis.createFirst')}
             </Button>
           </div>
         )}
